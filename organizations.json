@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T12:08:30+01:00",
+  "lastUpdated": "2026-12-01T19:43:19+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -13547,6 +13547,42 @@
       "sistEndret": "04.11.2025 13:11:28"
     },
     {
+      "organisasjonsnavn": "ADVOKATFIRMAET LEGALIS AS",
+      "innsender": "Ambita",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "SignedMortgageDeed"
+        }
+      ],
+      "organisasjonsnummer": "974675366",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "30.11.2026 14:13:22"
+    },
+    {
       "organisasjonsnavn": "TINDE ADVOKATFIRMA AS",
       "innsender": "post@propware.no",
       "roller": [
@@ -13659,6 +13695,42 @@
         }
       ],
       "sistEndret": "13.03.2026 08:30:57"
+    },
+    {
+      "organisasjonsnavn": "LEGAL24 ADVOKATFIRMA AS",
+      "innsender": "ambita",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        }
+      ],
+      "organisasjonsnummer": "998614007",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "30.11.2026 14:14:48"
     },
     {
       "organisasjonsnavn": "VINDEREN EIENDOMSMEGLING AS",
@@ -24297,6 +24369,42 @@
         }
       ],
       "sistEndret": "30.09.2026 09:10:42"
+    },
+    {
+      "organisasjonsnavn": "PROPEX NÆRINGSMEGLING AS",
+      "innsender": "Ambita AS (support@ambita.com)",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "SignedMortgageDeed"
+        }
+      ],
+      "organisasjonsnummer": "934921615",
+      "sendeliste": [
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        }
+      ],
+      "sistEndret": "01.12.2026 15:45:03"
     },
     {
       "organisasjonsnavn": "ADNOR ADVOKAT AS",
