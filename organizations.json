@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T19:43:19+01:00",
+  "lastUpdated": "2026-12-03T00:55:26+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -6471,6 +6471,114 @@
         }
       ],
       "sistEndret": "09.03.2026 14:09:50"
+    },
+    {
+      "organisasjonsnavn": "ADVANTI & PARTNERS HELGELAND AS",
+      "innsender": "Broker AS- support@broker.no",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "KjoepekontraktforespoerselFraBank"
+        }
+      ],
+      "organisasjonsnummer": "938723168",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "AvbruttSamhandling"
+        },
+        {
+          "meldingstype": "GjennomfoertEtinglysing"
+        },
+        {
+          "meldingstype": "OppnaaddPrioritetOK"
+        },
+        {
+          "meldingstype": "KjoepekontraktSvarFraMegler"
+        },
+        {
+          "meldingstype": "KjoepekontraktEndringFraMegler"
+        }
+      ],
+      "sistEndret": "02.12.2026 09:52:49"
+    },
+    {
+      "organisasjonsnavn": "BOCK ECKMANN BÆRUM AS",
+      "innsender": "Broker AS- support@broker.no",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "KjoepekontraktforespoerselFraBank"
+        }
+      ],
+      "organisasjonsnummer": "938665540",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "AvbruttSamhandling"
+        },
+        {
+          "meldingstype": "GjennomfoertEtinglysing"
+        },
+        {
+          "meldingstype": "OppnaaddPrioritetOK"
+        },
+        {
+          "meldingstype": "KjoepekontraktSvarFraMegler"
+        },
+        {
+          "meldingstype": "KjoepekontraktEndringFraMegler"
+        }
+      ],
+      "sistEndret": "02.12.2026 09:54:04"
     },
     {
       "organisasjonsnavn": "MELAND EIENDOMSMEGLING AS",
