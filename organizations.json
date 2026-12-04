@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:55:26+01:00",
+  "lastUpdated": "2026-12-04T03:53:03+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -24513,6 +24513,45 @@
         }
       ],
       "sistEndret": "01.12.2026 15:45:03"
+    },
+    {
+      "organisasjonsnavn": "ADVOKATSELSKAPET JUSTITIA AS",
+      "innsender": "Propware AS - post@propware.no",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "organisasjonsnummer": "977557445",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "GjennomfoertEtinglysing"
+        }
+      ],
+      "sistEndret": "03.12.2026 12:24:00"
     },
     {
       "organisasjonsnavn": "ADNOR ADVOKAT AS",
