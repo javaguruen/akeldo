@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T10:56:46+01:00",
+  "lastUpdated": "2026-12-07T12:01:25+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -18648,6 +18648,9 @@
         },
         {
           "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeed"
         }
       ],
       "organisasjonsnummer": "897414392",
@@ -18662,7 +18665,7 @@
           "meldingstype": "Intensjonsendring"
         }
       ],
-      "sistEndret": "29.04.2026 07:57:14"
+      "sistEndret": "07.12.2026 09:34:44"
     },
     {
       "organisasjonsnavn": "EGERSUND EIENDOMSMEGLING",
