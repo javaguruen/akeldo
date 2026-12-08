@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T12:01:25+01:00",
+  "lastUpdated": "2026-12-08T13:51:37+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -1359,6 +1359,42 @@
         }
       ],
       "sistEndret": "27.11.2026 15:55:31"
+    },
+    {
+      "organisasjonsnavn": "ADVOKATFIRMAET SLETTEBØ AS",
+      "innsender": "Ambita AS - support@ambita.com",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        }
+      ],
+      "organisasjonsnummer": "924301767",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "08.12.2026 08:46:52"
     },
     {
       "organisasjonsnavn": "Proffoppgjør AS",
