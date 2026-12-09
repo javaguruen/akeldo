@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T13:51:37+01:00",
+  "lastUpdated": "2026-12-09T15:19:24+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -20015,6 +20015,42 @@
       "sistEndret": "12.03.2026 15:14:04"
     },
     {
+      "organisasjonsnavn": "TASTO EIENDOM AS",
+      "innsender": "Ambita AS - support@ambita.com",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "SignedMortgageDeed"
+        }
+      ],
+      "organisasjonsnummer": "937887248",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "09.12.2026 13:51:14"
+    },
+    {
       "organisasjonsnavn": "DE PRESNO & PARTNERE AS",
       "innsender": "Ambita AS - support@ambita.com",
       "roller": [
@@ -26013,6 +26049,42 @@
         }
       ],
       "sistEndret": "25.11.2026 10:13:01"
+    },
+    {
+      "organisasjonsnavn": "STENSRUD & PARTNERE AS",
+      "innsender": "Ambita AS - support@ambita.com",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        }
+      ],
+      "organisasjonsnummer": "937627386",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "09.12.2026 13:40:45"
     },
     {
       "organisasjonsnavn": "HAUGESUND BOLIG OG PROSJEKTMEGLING AS",
