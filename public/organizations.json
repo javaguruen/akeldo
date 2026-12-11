@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T17:24:54+01:00",
+  "lastUpdated": "2026-12-11T18:41:50+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -12075,42 +12075,6 @@
         }
       ],
       "sistEndret": "12.03.2026 14:48:30"
-    },
-    {
-      "organisasjonsnavn": "BOA EIENDOMSMEGLING NORDSTRAND AS",
-      "innsender": "AMBITA AS - support@ambita.com",
-      "roller": [
-        {
-          "rolle": "Megler"
-        }
-      ],
-      "mottaksliste": [
-        {
-          "meldingstype": "SignedMortgageDeed"
-        },
-        {
-          "meldingstype": "IntensjonFraBank"
-        },
-        {
-          "meldingstype": "Intensjonsendring"
-        },
-        {
-          "meldingstype": "SignedMortgageDeedPdf"
-        }
-      ],
-      "organisasjonsnummer": "994524941",
-      "sendeliste": [
-        {
-          "meldingstype": "SignedMortgageDeedProcessed"
-        },
-        {
-          "meldingstype": "IntensjonssvarFraMegler"
-        },
-        {
-          "meldingstype": "Intensjonsendring"
-        }
-      ],
-      "sistEndret": "12.03.2026 14:57:53"
     },
     {
       "organisasjonsnavn": "EIENDOMSMEGLER 1 ØSTFOLD AKERSHUS AS",
