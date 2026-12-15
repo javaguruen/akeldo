@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T17:54:40+01:00",
+  "lastUpdated": "2026-12-15T22:15:05+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -9671,6 +9671,39 @@
       "sistEndret": "17.09.2026 10:53:04"
     },
     {
+      "organisasjonsnavn": "FJORD VEST EIENDOMSMEGLING AS",
+      "innsender": "Ambita AS (support@ambita.com)",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "organisasjonsnummer": "938866589",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "15.12.2026 15:33:31"
+    },
+    {
       "organisasjonsnavn": "OBOS Eiendomsmeglere AS",
       "innsender": "Broker AS - support@broker.no",
       "roller": [
@@ -9798,6 +9831,42 @@
         }
       ],
       "sistEndret": "04.11.2025 13:44:16"
+    },
+    {
+      "organisasjonsnavn": "PROMENADEN EIENDOMSMEGLING AS",
+      "innsender": "Ambita AS (support@ambita.com)",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        }
+      ],
+      "organisasjonsnummer": "838702422",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "sistEndret": "15.12.2026 15:41:30"
     },
     {
       "organisasjonsnavn": "JOHANNESSEN EIENDOMSMEGLING AS",
