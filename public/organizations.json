@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T22:15:05+01:00",
+  "lastUpdated": "2026-12-16T14:12:30+01:00",
   "akeldo": [
     {
       "organisasjonsnavn": "ETNE SPAREBANK",
@@ -20273,6 +20273,51 @@
       "sistEndret": "12.03.2026 14:34:03"
     },
     {
+      "organisasjonsnavn": "EMEGLING AS",
+      "innsender": "Broker AS- support@broker.no",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        }
+      ],
+      "organisasjonsnummer": "933674231",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "AvbruttSamhandling"
+        },
+        {
+          "meldingstype": "GjennomfoertEtinglysing"
+        },
+        {
+          "meldingstype": "OppnaaddPrioritetOK"
+        }
+      ],
+      "sistEndret": "16.12.2026 12:25:40"
+    },
+    {
       "organisasjonsnavn": "CULTURA SPAREBANK",
       "innsender": "Ambita AS - support@ambita.com",
       "roller": [
@@ -29187,6 +29232,60 @@
         }
       ],
       "sistEndret": "26.08.2026 14:56:40"
+    },
+    {
+      "organisasjonsnavn": "VOLAR AS",
+      "innsender": "Broker AS - support@broker.no",
+      "roller": [
+        {
+          "rolle": "Megler"
+        }
+      ],
+      "mottaksliste": [
+        {
+          "meldingstype": "SignedMortgageDeed"
+        },
+        {
+          "meldingstype": "SignedMortgageDeedPdf"
+        },
+        {
+          "meldingstype": "IntensjonFraBank"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "KjoepekontraktforespoerselFraBank"
+        }
+      ],
+      "organisasjonsnummer": "938507449",
+      "sendeliste": [
+        {
+          "meldingstype": "SignedMortgageDeedProcessed"
+        },
+        {
+          "meldingstype": "IntensjonssvarFraMegler"
+        },
+        {
+          "meldingstype": "Intensjonsendring"
+        },
+        {
+          "meldingstype": "AvbruttSamhandling"
+        },
+        {
+          "meldingstype": "GjennomfoertEtinglysing"
+        },
+        {
+          "meldingstype": "OppnaaddPrioritetOK"
+        },
+        {
+          "meldingstype": "KjoepekontraktSvarFraMegler"
+        },
+        {
+          "meldingstype": "KjoepekontraktEndringFraMegler"
+        }
+      ],
+      "sistEndret": "16.12.2026 12:32:37"
     }
   ]
 }
